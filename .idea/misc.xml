@@ -1,32 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="ExternalStorageConfigurationManager" enabled="true" />
-  <component name="MavenProjectsManager">
-    <option name="originalFiles">
-      <list>
-        <option value="$PROJECT_DIR$/untitled/pom.xml" />
-        <option value="$PROJECT_DIR$/Basics_1/pom.xml" />
-        <option value="$PROJECT_DIR$/DFS/DFS3/pom.xml" />
-        <option value="$PROJECT_DIR$/../DFS/pom.xml" />
-        <option value="$PROJECT_DIR$/../DFS_2_number of islands/pom.xml" />
-        <option value="$PROJECT_DIR$/../DFS_3_path_exists_bw_vertices/pom.xml" />
-        <option value="$PROJECT_DIR$/../DFS_4_undirected_directed/pom.xml" />
-        <option value="$PROJECT_DIR$/../DFS_5_totsl+pathsfrom_s_d_m_edges/untitled1/pom.xml" />
-        <option value="$PROJECT_DIR$/../total_pathsfrom_s_d_with_m_edges/pom.xml" />
-        <option value="$PROJECT_DIR$/../DFS_5_Flood_Fill_Algorithm/Flood_Fill_Algorithm/pom.xml" />
-        <option value="$PROJECT_DIR$/../Sudoko/Sudoko/pom.xml" />
-        <option value="$PROJECT_DIR$/../Permutation/Permutations/pom.xml" />
-        <option value="$PROJECT_DIR$/../Valid_sudako/Valid_sudako/pom.xml" />
-        <option value="$PROJECT_DIR$/../Solve_sudoko/Solve_sudoko/pom.xml" />
-        <option value="$PROJECT_DIR$/../remove_n_node/LinkedList1/pom.xml" />
-        <option value="$PROJECT_DIR$/../Edit_distance/Edit_distance/pom.xml" />
-        <option value="$PROJECT_DIR$/../Weighted_Min_distance_graph/Weighted_Min_distance_graph/pom.xml" />
-        <option value="$PROJECT_DIR$/../Merge_Sorted_Array/Merge_Sorted_Array/pom.xml" />
-        <option value="$PROJECT_DIR$/../Subsets/Subsets/pom.xml" />
-        <option value="$PROJECT_DIR$/../Rat/Rat/pom.xml" />
-      </list>
-    </option>
-  </component>
-  <component name="ProjectRootManager" version="2" languageLevel="JDK_18" default="true" project-jdk-name="18" project-jdk-type="JavaSDK">
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="11" project-jdk-type="JavaSDK">
     <output url="file://$PROJECT_DIR$/out" />
   </component>
 </project>
